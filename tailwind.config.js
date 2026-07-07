@@ -12,6 +12,4 @@ module.exports = {
       }
     },
   },
-  plugins: [],
-}
-
+  plugins: [],;
