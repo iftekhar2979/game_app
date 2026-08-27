@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./App.{js,jsx,ts,tsx}", "./src/**/*.{js,jsx,ts,tsx}"],
+  content: ['./App.{js,jsx,ts,tsx}', './src/**/*.{js,jsx,ts,tsx}'],
   theme: {
     extend: {
       colors: {
@@ -8,8 +8,8 @@ module.exports = {
         background: '#000000',
         textPrimary: '#FFFFFF',
         textSecondary: '#A3A3A3',
-        backgroundSecondary: "#7A29AF"
-      }
+        backgroundSecondary: '#7A29AF',
+      },
     },
   },
   plugins: [],
