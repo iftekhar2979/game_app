@@ -11,5 +11,4 @@ module.exports = {
     // Google ships its own mock; Apple and Facebook are stubbed in jest.setup.js.
     './node_modules/@react-native-google-signin/google-signin/jest/build/jest/setup.js',
     './jest.setup.js',
-  ],
-};
+  ],;
