@@ -49,5 +49,4 @@ module.exports = {
       },
     },
   },
-  plugins: [],
-};
+  plugins: [],;
